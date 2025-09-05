@@ -742,6 +742,19 @@ const commandOptionsWithoutBuild: CommandLineOption[] = [
         transpileOptionValue: undefined,
     },
     {
+        name: "errorOutFile",
+        type: "string",
+        // affectsEmit: true,
+        // affectsBuildInfo: true,
+        // affectsDeclarationPath: true,
+        isFilePath: true,
+        paramType: Diagnostics.FILE,
+        showInSimplifiedHelpView: true,
+        category: Diagnostics.Emit,
+        description: Diagnostics.Specify_a_file_to_write_build_errors_to,
+        transpileOptionValue: undefined,
+    },
+    {
         name: "outDir",
         type: "string",
         affectsEmit: true,
@@ -753,6 +766,7 @@ const commandOptionsWithoutBuild: CommandLineOption[] = [
         category: Diagnostics.Emit,
         description: Diagnostics.Specify_an_output_folder_for_all_emitted_files,
     },
+
     {
         name: "rootDir",
         type: "string",
